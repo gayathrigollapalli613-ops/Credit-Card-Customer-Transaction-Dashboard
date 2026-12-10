@@ -7,10 +7,12 @@ This project focuses on analyzing credit card customer profiles and transaction 
 ## Dashboard Preview
 
 ### 1. Customer Report
-![Customer Report](Screenshots/Customer_Report.png)
+
+![Customer Dashboard](Customer_Report.png)
 
 ### 2. Transaction Report
-![Transaction Report](Screenshots/Transaction_Report.png)
+
+![Transaction Dashboard](Transaction_Report.png)
 
 ## Tools & Technologies
 
@@ -50,9 +52,9 @@ This project focuses on analyzing credit card customer profiles and transaction 
 
 ## Project Files
 
-- `Credit_Card_Dashboard.pbix` – Power BI project file
+- `Transaction Report.pbix` – Power BI project file
 - `Dashboard_Report.pdf` – Exported dashboard report
-- `Screenshots/` – Dashboard screenshots
+- `Customer_Report.png, Transaction_Report.png` – Dashboard screenshots
 
 ## Key Learning Outcomes
 
